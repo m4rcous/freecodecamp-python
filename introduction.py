@@ -235,3 +235,284 @@ my_str = 'Hello World!'
 print('Hello' in my_str)  # -> True
 print('World' in my_str)  # -> True
 print('Python' in my_str)  # -> False
+
+print('Hello' not in my_str)  # -> False
+print('Python' not in my_str)  # -> True
+
+##############################################################################################################################################################
+# Notas
+
+# Métodos integrados de strings en Python
+my_str = "  Hello, World!  "
+
+# upper(): convierte todos los caracteres a mayúsculas
+uppercase_my_str = my_str.upper()
+print(uppercase_my_str)  # -> "  HELLO, WORLD!  "
+
+# lower(): convierte todos los caracteres a minúsculas
+lowercase_my_str = my_str.lower()
+print(lowercase_my_str)  # -> "  hello, world!  "
+
+# strip(): elimina los espacios en blanco al inicio y al final de la cadena
+stripped_my_str = my_str.strip()
+print(stripped_my_str)  # -> "Hello, World!"
+
+# replace(old, new): reemplaza todas las apariciones de una subcadena por otra
+replaced_my_str = my_str.replace("World", "Python")
+print(replaced_my_str)  # -> "  Hello, Python!  "
+
+my_other_str = "Hello, Thorffin!"
+print(my_other_str)
+if "Thorffin" in my_other_str:
+    replaced_my_other_str = my_other_str.replace("Thorffin", "Askeladd")
+    print(replaced_my_other_str)  # -> "Hello, Askeladd!"
+
+# split(separator): divide la cadena en una lista de subcadenas usando el separador especificado. Si no se especifica ningún separador, se divide por espacios de manera default
+split_words = my_str.split()
+print(split_words)  # -> ['Hello,', 'World!']
+
+split_words_by_comma = my_str.split(',')
+print(split_words_by_comma)  # -> ['  Hello', ' World!  ']
+
+# join(iterable): une una secuencia de cadenas en una sola cadena, usando la cadena original como separador
+words_list = ['Hello', 'World', 'from', 'Python']
+joined_my_str = ' '.join(words_list)
+print(joined_my_str)  # -> "Hello World from Python"
+joined_my_str_with_underscore = '_'.join(words_list)
+print(joined_my_str_with_underscore)  # -> "Hello_World_from_Python"
+
+# startswith(substring): verifica si la cadena comienza con la subcadena especificada
+starts_with_hello = my_str.strip().startswith("Hello")
+print(starts_with_hello)  # -> True
+starts_with_world = my_str.strip().startswith("World")
+print(starts_with_world)  # -> False
+
+# endswith(substring): verifica si la cadena termina con la subcadena especificada
+ends_with_exclamation = my_str.strip().endswith("!")
+print(ends_with_exclamation)  # -> True
+ends_with_period = my_str.strip().endswith(".")
+print(ends_with_period)  # -> False
+
+# find(substring): busca una subcadena dentro de la cadena y devuelve el índice de la primera aparición. Devuelve -1 si no se encuentra
+world_index = my_str.find("World")
+print(world_index)  # -> 8
+not_found_index = my_str.find("Python")
+print(not_found_index)  # -> -1
+
+# count(substring): cuenta el número de veces que una subcadena aparece en la cadena
+hello_count = my_str.count("Hello")
+print(hello_count)  # -> 1
+python_count = my_str.count(' ')
+print(python_count)  # -> 5
+
+# capitalize(): convierte el primer carácter a mayúscula y el resto a minúsculas
+capitalized_my_str = my_str.strip().capitalize()
+print(capitalized_my_str)  # -> "Hello, world!  "
+
+# isupper(): verifica si todos los caracteres son mayúsculas
+is_upper = my_str.isupper()
+print(is_upper)  # -> False
+
+upper_str = "HELLO"
+is_upper = upper_str.isupper()
+print(is_upper)  # -> True
+
+# islower(): verifica si todos los caracteres son minúsculas
+is_lower = my_str.islower()
+print(is_lower)  # -> False
+
+lower_str = "hello"
+is_lower = lower_str.islower()
+print(is_lower)  # -> True
+
+practice_str = "  Python Programming  "
+print(practice_str)  # ->  Python Programming 
+is_python_upper = practice_str.strip().isupper()
+print(is_python_upper)  # -> False
+
+is_programming_lower = practice_str.strip().islower()
+print(is_programming_lower)  # -> False
+
+split_practice_str = practice_str.strip().split()
+print(split_practice_str)  # -> ['Python', 'Programming']
+
+print(split_practice_str[0])  # -> Python
+print(split_practice_str[1])  # -> Programming
+
+upper_python = split_practice_str[0].upper()
+print(upper_python)  # -> PYTHON
+
+lower_programming = split_practice_str[1].lower()
+print(lower_programming)  # -> programming
+
+split_practice_str[0] = upper_python
+split_practice_str[1] = lower_programming
+
+joined_practice_str = ' '.join(split_practice_str)
+print(joined_practice_str)  # -> PYTHON programming
+
+# title(): convierte el primer carácter de cada palabra a mayúscula y el resto a minúsculas
+other_other_str = "hello world from python"
+titled_other_other_str = other_other_str.title()
+print(titled_other_other_str)  # -> "Hello World From Python"
+
+################################################################################################################################################################
+# Notas
+
+# Números enteros (int) en Python
+# Los números enteros son números enteros sin puntos decimales, ya sean positivos o negativos}
+
+my_int_1 = 56
+my_int_2 = -4
+
+print(type(my_int_1)) # <class 'int'>
+print(type(my_int_2)) # <class 'int'>
+
+sum_ints = my_int_1 + my_int_2
+print('Integer Addition:', sum_ints)
+
+# Subtraction
+diff_ints = my_int_1 - my_int_2
+print('Integer Subtraction:', diff_ints)
+
+
+# Multiplication
+product_ints = my_int_1 * my_int_2
+print('Integer Multiplication:', product_ints)
+
+# Division
+div_ints = my_int_1 / my_int_2
+print('Integer Division:', div_ints)
+
+# Floating-point numbers (float) in Python
+# Los números de punto flotante son números que tienen una parte decimal
+my_float_1 = -12.0
+my_float_2 = 4.9
+
+print(type(my_float_1)) # <class 'float'>
+print(type(my_float_2)) # <class 'float'>
+
+float_addition = my_float_1 + my_float_2
+print('Float Addition:', float_addition)
+
+float_subtraction = my_float_2 - my_float_1
+print('Float Subtraction:', float_subtraction)
+
+float_multiplication = my_float_2 * my_float_1
+print('Float Multiplication:', float_multiplication)
+
+float_division = my_float_2 / my_float_1
+print('Float Division:', float_division)
+
+my_int = 56
+my_float = 5.4
+
+sum_int_and_float = my_int + my_float
+
+print(sum_int_and_float) # 61.4
+print(type(sum_int_and_float)) # <class 'float'>
+
+# Obtención del resto de una división usando el operador módulo %
+my_int_1 = 56
+my_int_2 = 12
+
+my_float_1 = 5.4
+my_float_2 = 12.0
+
+mod_ints = my_int_1 % my_int_2
+mod_floats = my_float_2 % my_float_1
+
+print('Integer Modulus:', mod_ints) # Integer Modulus: 8
+print('Float Modulus:', mod_floats) # Float Modulus: 1.1999999999999993
+
+my_other_int_1 = 10
+my_other_int_2 = 3
+
+print(my_other_int_1 % my_other_int_2) # 0
+
+# División entera usando el operador //. Devuelve el resultado de la división redondeado hacia abajo al entero más cercano
+floor_div_ints = my_int_1 // my_int_2
+floor_div_floats = my_float_2 // my_float_1
+
+print('Integer Floor Division:', floor_div_ints) # Integer Floor Division: 4
+print('Float Floor Division:', floor_div_floats) # Float Floor Division: 2.0
+
+print(my_other_int_1 // my_other_int_2) # 3
+
+# Convertir entre tipos de datos numéricos
+# Python nos permite convertir datos numéricos o cadenas en enteros o flotantes usando las funciones int() y float()
+
+my_int_1 = 56
+my_float_1 = float(my_int_1) # Conversión de int a float
+print(my_float_1) # 56.0
+print(type(my_float_1)) # <class 'float'>
+
+my_float_2 = 4.9
+my_int_2 = int(my_float_2) # Conversión de float a int (se pierde la parte decimal)
+print(my_int_2) # 4
+print(type(my_int_2)) # <class 'int'>
+
+my_str_int = "100"
+my_str_float = "12.34"
+
+converted_int = int(my_str_int) # Conversión de str a int
+converted_float = float(my_str_float) # Conversión de str a float   
+
+print(converted_int) # 100
+print(type(converted_int)) # <class 'int'>
+
+print(converted_float) # 12.34
+print(type(converted_float)) # <class 'float'>
+
+# Redondeo de números flotantes usando la función round()
+my_int_1 = 4.798
+my_int_2 = 4.253
+
+rounded_int_1 = round(my_int_1)
+rounded_int_2 = round(my_int_2, 1)
+
+print(rounded_int_1) # 5
+print(rounded_int_2) # 4.3
+
+# abs(): valor absoluto de un número
+num = -15
+
+absolute_value = abs(num)
+print(absolute_value) # 15
+
+# Representación binaria, octal y hexadecimal de números enteros
+my_int = 56
+
+binary_representation = bin(my_int)
+print(binary_representation)  # 0b111000
+
+octal_representation = oct(my_int)
+print(octal_representation) # 0o70
+
+hex_representation = hex(my_int)
+print(hex_representation) # 0x38
+
+# Potencia
+result_1 = pow(2, 3)  # Equivalent to 2 ** 3
+print(result_1)  # 8
+
+result_2 = pow(2, 3, 5)  # (2 ** 3) % 5
+print(result_2)  # 3
+
+################################################################################################################################################################
+
+# Notas
+# Ya sabemos sobre asignación aumentada con +=, -=, *=, /=, etc.
+
+################################################################################################################################################################
+
+# Notas
+# Ya sabemos sobre las funciones personales y las funciones integradas
+
+name = input('Enter your name: ')  # -> input() solicita al usuario que ingrese datos desde la consola
+print('Hello,', name)
+
+################################################################################################################
+
+# Notas
+
